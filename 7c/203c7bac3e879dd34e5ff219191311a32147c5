@@ -1,0 +1,23 @@
+package.json
+  s_f9c37d762ce83c::t_3e6b5c37f5a7d3 10-12
+src/format-bridge.ts
+  s_f9c37d762ce83c::t_0b1324a7f76658 14-17,99,102,145-149,152,161-162,205-211,213-232,234-238,240-242,244-246,248-253,270-272,277-282,351-384
+test/format-bridge.test.ts
+  s_f9c37d762ce83c::t_b06bd77821e37a 1-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7c203c7bac3e879dd34e5ff219191311a32147c5",
+  "prompts": {},
+  "sessions": {
+    "s_f9c37d762ce83c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "agent-392e0669-0ba6-47bc-bd72-e5c18bc007b7",
+        "model": "unknown"
+      },
+      "human_author": "Test User <beettlle@gmail.com>"
+    }
+  }
+}
