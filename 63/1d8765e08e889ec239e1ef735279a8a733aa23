@@ -1,0 +1,45 @@
+README.md
+  s_d678217657e5bc::t_ae3d3f50d592fd 113
+  s_d678217657e5bc::t_4e29874c282e65 46
+  s_d678217657e5bc::t_0e431c943ef1e1 54-70
+test/client-pool.test.ts
+  s_d678217657e5bc::t_4655bea5d289d8 7-14
+  s_d678217657e5bc::t_713d820243313a 121-123
+  s_d678217657e5bc::t_e3a7d4e82e6764 92,102-104,109-111,117-120,124-126
+  s_d678217657e5bc::t_fef8cba48f72dc 80-91,93-101,105-108
+  s_d678217657e5bc::t_cb22552a45ed5d 1-6,15-79,127-182
+  s_d678217657e5bc::t_224ddb3b18dcff 112-116
+src/index.ts
+  s_d678217657e5bc::t_6d9726a732b6d2 132-134,137
+  s_d678217657e5bc::t_1a610ba9458a53 14
+  s_d678217657e5bc::t_6fddf7efb972a1 283
+  s_d678217657e5bc::t_cecad3f8ed963e 114
+  s_d678217657e5bc::t_0758e09eb1279c 65
+  s_d678217657e5bc::t_6a8c55f398f307 12
+  s_d678217657e5bc::t_8498f9f8528d7f 46-47
+  s_d678217657e5bc::t_79eb7750f1be15 36-38
+src/client-pool.ts
+  s_d678217657e5bc::t_b76cc76706545d 34-37,54-65,71,73-78
+  s_d678217657e5bc::t_06ea20c4db73a0 38-53
+  s_d678217657e5bc::t_68db75be147f7a 84-88
+  s_d678217657e5bc::t_e7107cc521383c 7-8
+  s_d678217657e5bc::t_6c73edb33081bf 66-70,72
+  s_d678217657e5bc::t_bf68836f9b4345 100-101
+  s_d678217657e5bc::t_43ad866680def2 1-6,9-33,79-83,89-99,102-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "631d8765e08e889ec239e1ef735279a8a733aa23",
+  "prompts": {},
+  "sessions": {
+    "s_d678217657e5bc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1178d2b6-0547-43f3-b6cd-869614f1735c",
+        "model": "default"
+      },
+      "human_author": "Cesar Delgado <beettlle@gmail.com>"
+    }
+  }
+}
