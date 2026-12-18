@@ -1,0 +1,28 @@
+test/format-bridge.test.ts
+  s_d678217657e5bc::t_3ffee2231987e9 80-91
+src/format-bridge.ts
+  s_d678217657e5bc::t_a2823c0d83abe3 13
+  s_d678217657e5bc::t_9c307d282a5037 343
+  s_d678217657e5bc::t_d0aeefe3dd1ffa 366-370
+  s_d678217657e5bc::t_c36d2777cd9093 260
+package-lock.json
+  s_d678217657e5bc::t_4f7b2648bf5524 11,2742-2744
+package.json
+  s_d678217657e5bc::t_132603dd0a598a 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4932229cc37041a780372cd81287596b0cdae3e9",
+  "prompts": {},
+  "sessions": {
+    "s_d678217657e5bc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1178d2b6-0547-43f3-b6cd-869614f1735c",
+        "model": "default"
+      },
+      "human_author": "Cesar Delgado <beettlle@gmail.com>"
+    }
+  }
+}
