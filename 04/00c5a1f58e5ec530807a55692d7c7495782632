@@ -1,0 +1,31 @@
+test/compress-mode.test.ts
+  s_d678217657e5bc::t_58c8f0a090983d 1-71
+src/compress-mode.ts
+  s_d678217657e5bc::t_3844e3ccfd2bbb 1-45
+src/index.ts
+  s_d678217657e5bc::t_b2ad860b570a5a 49-51
+  s_d678217657e5bc::t_73cd07dc28c77d 15
+  s_d678217657e5bc::t_01400c8b752721 152
+  s_d678217657e5bc::t_87c3b8824867dc 71-78
+  s_d678217657e5bc::t_a65b2045af2143 297
+README.md
+  s_d678217657e5bc::t_b0e3d44b7967f7 128
+  s_d678217657e5bc::t_39a9fdd30e7ee4 47
+  s_d678217657e5bc::t_4f5a2e4a66507b 55-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0400c5a1f58e5ec530807a55692d7c7495782632",
+  "prompts": {},
+  "sessions": {
+    "s_d678217657e5bc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1178d2b6-0547-43f3-b6cd-869614f1735c",
+        "model": "default"
+      },
+      "human_author": "Cesar Delgado <beettlle@gmail.com>"
+    }
+  }
+}
